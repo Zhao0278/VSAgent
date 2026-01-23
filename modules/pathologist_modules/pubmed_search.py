@@ -134,7 +134,7 @@ def fetch_fulltext_from_pmc(pmid):
         return None
 
 
-def build_and_query_rag(protein_name: str):
+def search_pubmed(protein_name: str):
     q = build_query(protein_name)
     q = " ".join(q.split())  # 清理多余空格
     print("Searching PubMed for:", q)

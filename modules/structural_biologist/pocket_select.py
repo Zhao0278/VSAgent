@@ -1,4 +1,4 @@
-
+from utils.llm_tools import llm
 
 
 def select_pdb(prompts, purpose: str, pdb_infos: str) -> str:
@@ -9,4 +9,5 @@ def select_pdb(prompts, purpose: str, pdb_infos: str) -> str:
         {"role": "user", "content": pdb_infos},
     ]
     pdb_select_result = llm(pdb_select_messages)
-    return pdb_select_result
+    return pdb_select_result['selected_pdb_id']
+    # return pdb_select_result

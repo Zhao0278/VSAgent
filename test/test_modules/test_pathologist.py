@@ -6,7 +6,6 @@ from modules.pathologist_modules.pubmed_search import build_and_query_rag
 load_dotenv()
 
 
-
 def test_reactome_search():
     protein_name = "TP53"
     result = reactome_search(protein_name)
